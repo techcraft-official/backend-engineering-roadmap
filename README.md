@@ -1,0 +1,62 @@
+# Backend Engineering & Internals Roadmap (Tiếng Việt)
+
+> Lộ trình 5 giai đoạn giúp Software Engineer chuyển từ *"biết viết API chạy được"* sang **hiểu bản chất bên dưới**, **đánh giá đúng trade-off** và **tự tin xử lý hệ thống Production**.
+
+Triết lý biên tập của **TechCraft**:
+- **Truth > Virality** — Không đơn giản hóa sai bản chất.
+- **Understanding > Memorization** — Hiểu cơ chế để suy luận, không học vẹt.
+- **Decision Making > Definitions** — Biết khi nào chọn A, khi nào chọn B và cái giá đi kèm.
+- **Production > Theory** — Luôn bắt đầu từ hành vi thực tế khi có tải và sự cố.
+
+---
+
+## Bản đồ 5 giai đoạn
+
+```text
+[1. Networking & HTTP]
+          │
+          ▼
+[2. Database Internals]
+          │
+          ▼
+[3. Caching & Concurrency]
+          │
+          ▼
+[4. Distributed Systems]
+          │
+          ▼
+[5. Production Observability & Operations]
+```
+
+| Giai đoạn | Chủ đề trọng tâm | Mental Model cốt lõi |
+|---|---|---|
+| **[01. Networking & HTTP](./01-networking-http/README.md)** | HTTP/1.1 vs HTTP/2, TCP/TLS, Keep-Alive, Reverse Proxy vs CDN, WebSocket vs SSE vs Polling, gRPC (L4 vs L7) | Mỗi hop mạng có độ trễ, timeout và giới hạn kết nối riêng |
+| **[02. Database Internals](./02-database-internals/README.md)** | Page/Storage, B-Tree vs GIN vs Expression Index, MVCC & Autovacuum, WAL & Checkpoint, Isolation Levels, Zero-Downtime Migration, Partitioning vs Sharding, Read Replica Lag | Database bảo vệ tính đúng đắn qua Snapshot, Lock và ghi tuần tự WAL |
+| **[03. Caching & Concurrency](./03-caching-concurrency/README.md)** | Cache-Aside vs Write-Through, Cache Stampede, Cache Key Isolation, Redis Failover, Pessimistic vs Optimistic Lock, Connection Pool & PgBouncer | Cache giảm tải đọc nhưng đưa thêm bài toán nhất quán và điểm lỗi mới |
+| **[04. Distributed Systems](./04-distributed-systems/README.md)** | Modular Monolith vs Microservices, Sync vs Async Queue, Kafka vs RabbitMQ/SQS, Dual Write & Outbox, Idempotency Key, Retry Storm + Jitter, DLQ & Poison Pill, Rate Limiting | Mạng không đáng tin cậy — thiết kế luôn phải tính đến gọi lặp và lỗi một phần |
+| **[05. Production Observability](./05-production-observability/README.md)** | Structured Log & PII Redaction, p50/p95/p99, Distributed Tracing, Graceful Shutdown (K8s), Capacity Estimation, Blameless Post-mortem | Không đo được từng chặng thì chỉ đang đoán mò |
+
+---
+
+## Cách học hiệu quả với lộ trình này
+
+1. **Đừng đọc để thuộc khái niệm.** Với mỗi chủ đề, luôn tự trả lời 3 câu hỏi:
+   - *Cơ chế này sinh ra để giải quyết vấn đề cụ thể nào?*
+   - *Trong điều kiện nào nó phản tác dụng hoặc không cần dùng?*
+   - *Khi nó gặp lỗi trên Production, mình xem metric/log nào đầu tiên?*
+2. **Đối chiếu trực tiếp với hệ thống đang làm.** Lấy 1 endpoint thật trong dự án để lần theo request từ CDN → Reverse Proxy → App → Connection Pool → DB.
+3. **Kết hợp với cẩm nang sự cố:** xem thêm repository anh em [`production-incident-handbook`](../production-incident-handbook/README.md) để thực hành quy trình chẩn đoán từng bước.
+
+---
+
+## Tài nguyên đào sâu từ TechCraft
+
+- **Series Backend Internals (5 phần mở miễn phí trên Dev Insider):** [patreon.com/collection/2114789](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+- **Series Database Internals (5 phần mở miễn phí trên Dev Insider):** [patreon.com/collection/2115129](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+- **Khóa Backend Engineering chuẩn Production (Udemy):** [Xem nội dung khóa học](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+- **Khóa Database Internals (Udemy, xem trước miễn phí P01 & P02):** [dub.sh/database-udemy](https://dub.sh/database-udemy)
+- **Khóa Production Database Design (Udemy, xem trước miễn phí P01 & P02):** [dub.sh/db-design-udemy](https://dub.sh/db-design-udemy)
+
+---
+
+Giấy phép: [MIT](./LICENSE) · Bảo trì bởi **TechCraft** (`Engineering Education Platform`).
