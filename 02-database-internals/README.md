@@ -49,4 +49,6 @@
 
 ---
 
-Đọc thêm (5 phần mở miễn phí): [TechCraft Dev Insider — Database Internals](https://www.patreon.com/collection/2115129?view=expanded&source=github) · Khóa thực hành: [Database Internals (Udemy)](https://dub.sh/database-udemy) · [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo khung kiến thức Database cốt lõi theo thứ tự học; bản đầy đủ đi sâu cấu trúc page/B+Tree, MVCC, WAL và bài toán thiết kế DB chịu tải Production.
+> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)

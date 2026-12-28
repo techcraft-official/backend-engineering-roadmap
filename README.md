@@ -56,11 +56,10 @@ Triết lý biên tập của **TechCraft**:
 
 ## Tài nguyên đào sâu từ TechCraft
 
-- **Series Backend Internals (5 phần mở miễn phí trên Dev Insider):** [patreon.com/collection/2114789](https://www.patreon.com/collection/2114789?view=expanded&source=github)
-- **Series Database Internals (5 phần mở miễn phí trên Dev Insider):** [patreon.com/collection/2115129](https://www.patreon.com/collection/2115129?view=expanded&source=github)
-- **Khóa Backend Engineering chuẩn Production (Udemy):** [Xem nội dung khóa học](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
-- **Khóa Database Internals (Udemy, xem trước miễn phí P01 & P02):** [dub.sh/database-udemy](https://dub.sh/database-udemy)
-- **Khóa Production Database Design (Udemy, xem trước miễn phí P01 & P02):** [dub.sh/db-design-udemy](https://dub.sh/db-design-udemy)
+> *Roadmap này là bản đồ tổng quan 5 giai đoạn để biết mình cần học gì theo thứ tự. Để đi sâu cơ chế bên dưới, bài tập Production và phân tích trade-off đầy đủ:*
+
+- **TechCraft Dev Insider (Patreon — nhiều series mở miễn phí `P01–P05`):** [Backend Internals](https://www.patreon.com/collection/2114789?view=expanded&source=github) · [Database Internals](https://www.patreon.com/collection/2115129?view=expanded&source=github) · [Production Database Design](https://www.patreon.com/collection/2489303?view=expanded&source=github) · [Database Optimization](https://www.patreon.com/collection/2555584?view=expanded&source=github)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 
 ---
 

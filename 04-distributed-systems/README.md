@@ -45,4 +45,6 @@
 
 ---
 
-Đọc thêm khóa thực chiến: [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Mục này điểm lại các khái niệm nền của hệ thống phân tán; bản trọn bộ đào sâu lỗi một phần, idempotency, hàng đợi bất đồng bộ và thiết kế chịu lỗi Production.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
