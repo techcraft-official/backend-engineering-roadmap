@@ -45,7 +45,12 @@ Triết lý biên tập của **TechCraft**:
    - *Trong điều kiện nào nó phản tác dụng hoặc không cần dùng?*
    - *Khi nó gặp lỗi trên Production, mình xem metric/log nào đầu tiên?*
 2. **Đối chiếu trực tiếp với hệ thống đang làm.** Lấy 1 endpoint thật trong dự án để lần theo request từ CDN → Reverse Proxy → App → Connection Pool → DB.
-3. **Kết hợp với cẩm nang sự cố:** xem thêm repository anh em [`production-incident-handbook`](../production-incident-handbook/README.md) để thực hành quy trình chẩn đoán từng bước.
+3. **Kết hợp với hệ sinh thái 5 repository anh em của TechCraft:**
+   - [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) — `8` playbook chẩn đoán sự cố Production & mẫu Blameless Post-mortem 1 trang.
+   - [`database-internals`](https://github.com/techcraft-official/database-internals) — Cơ chế B+Tree, MVCC, WAL, Isolation Levels, `EXPLAIN` & Zero-Downtime Migration.
+   - [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) — `8` sơ đồ System Design (Mermaid) kèm phân tích trade-off.
+   - [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) — `6` pattern chịu lỗi hệ thống phân tán chuẩn Production.
+   - [`engineering-cheatsheets`](https://github.com/techcraft-official/engineering-cheatsheets) — `6` cheat sheet tra cứu nhanh hằng ngày.
 
 ---
 

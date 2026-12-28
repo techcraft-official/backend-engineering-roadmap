@@ -42,7 +42,7 @@ Khi API chậm nhưng câu SQL nhanh, luôn đo đủ 5 đoạn:
 
 ## 6. Blameless Post-mortem
 
-- Xem mẫu chuẩn 1 trang tại [`production-incident-handbook/templates/blameless-postmortem-1page.md`](../../production-incident-handbook/templates/blameless-postmortem-1page.md).
+- Xem mẫu chuẩn 1 trang tại [`production-incident-handbook/templates/blameless-postmortem-1page.md`](https://github.com/techcraft-official/production-incident-handbook/blob/main/templates/blameless-postmortem-1page.md).
 
 ---
 
