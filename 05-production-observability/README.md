@@ -47,5 +47,5 @@ Khi API chậm nhưng câu SQL nhanh, luôn đo đủ 5 đoạn:
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Khung trên giúp định hình những gì cần đo; nội dung chuyên sâu đi vào distributed tracing, tail latency p95/p99, graceful shutdown và quy trình vận hành thực chiến.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
