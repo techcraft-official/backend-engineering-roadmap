@@ -58,7 +58,7 @@ Triết lý biên tập của **TechCraft**:
 
 > *Roadmap này là bản đồ tổng quan 5 giai đoạn để biết mình cần học gì theo thứ tự. Để đi sâu cơ chế bên dưới, bài tập Production và phân tích trade-off đầy đủ:*
 
-- **TechCraft Dev Insider (Patreon — nhiều series mở miễn phí `P01–P05`):** [Backend Internals](https://dub.sh/cta-insider) · [Database Internals](https://www.patreon.com/collection/2115129?view=expanded&source=github) · [Production Database Design](https://www.patreon.com/collection/2489303?view=expanded&source=github) · [Database Optimization](https://www.patreon.com/collection/2555584?view=expanded&source=github)
+- **TechCraft Dev Insider (Patreon — nhiều series mở miễn phí `P01–P05`):** [Backend Internals](https://dub.sh/cta-insider) · [Database Internals](https://dub.sh/cta-insider) · [Production Database Design](https://dub.sh/cta-insider) · [Database Optimization](https://dub.sh/cta-insider)
 - **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 
 ---
