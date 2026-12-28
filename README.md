@@ -12,20 +12,12 @@ Triết lý biên tập của **TechCraft**:
 
 ## Bản đồ 5 giai đoạn
 
-```text
-[1. Networking & HTTP]
-          │
-          ▼
-[2. Database Internals]
-          │
-          ▼
-[3. Caching & Concurrency]
-          │
-          ▼
-[4. Distributed Systems]
-          │
-          ▼
-[5. Production Observability & Operations]
+```mermaid
+flowchart LR
+  S1["01. Networking & HTTP"] --> S2["02. Database Internals"]
+  S2 --> S3["03. Caching & Concurrency"]
+  S3 --> S4["04. Distributed Systems"]
+  S4 --> S5["05. Observability & Ops"]
 ```
 
 | Giai đoạn | Chủ đề trọng tâm | Mental Model cốt lõi |
