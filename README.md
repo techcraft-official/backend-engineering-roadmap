@@ -13,7 +13,9 @@ Triết lý biên tập của **TechCraft**:
 > **Một request đi qua những đâu trước khi chạm database?**
 > [Đọc ví dụ miễn phí](./01-networking-http/README.md) · [Học tiếp với Backend Internals trên Dev Insider](https://www.patreon.com/collection/2114789)
 >
-> [Bài tập trên TechCraft Hub · API timeout dù CPU thấp](https://techcraft-official.github.io/awesome-engineering/repo/developer-roadmap/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+> [Thử trực tiếp · Tính số kết nối tối thiểu](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+>
+> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
 ## Bản đồ 5 giai đoạn
 
