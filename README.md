@@ -20,6 +20,10 @@ Triết lý biên tập của **TechCraft**:
 **[Backend Interview Scenarios](backend-interview-scenarios/README.md)** · [English](backend-interview-scenarios/README.en.md)
 Luyện trả lời trong 90 giây rồi mở tiêu chí tự chấm.
 
+## Mẫu thực hành miễn phí · Free templates
+
+- [Kiểm tra trước khi đưa dịch vụ lên production](./templates/production-readiness.md) · [Production readiness review](./templates/production-readiness.en.md)
+
 ## Bản đồ 5 giai đoạn
 
 ```mermaid
@@ -60,8 +64,8 @@ flowchart LR
 
 > *Roadmap này là bản đồ tổng quan 5 giai đoạn để biết mình cần học gì theo thứ tự. Để đi sâu cơ chế bên dưới, bài tập Production và phân tích trade-off đầy đủ:*
 
-- **TechCraft Dev Insider (Patreon — nhiều series mở miễn phí `P01–P05`):** [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Production Database Design](https://www.patreon.com/collection/2489303) · [Database Optimization](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Production Database Design](https://www.patreon.com/collection/2489303) · [Database Optimization](https://www.patreon.com/collection/2555584)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
 
 ---
 

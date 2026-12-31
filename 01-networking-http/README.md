@@ -45,5 +45,5 @@ Hai lớp này bổ trợ nhau chứ không thay thế nhau.
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Tài liệu này tóm gọn bản đồ từng hop mạng và điểm nghẽn thường gặp; bản chuyên sâu mổ xẻ trọn vẹn request lifecycle, TCP/TLS, keep-alive và hành vi dưới tải thật.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

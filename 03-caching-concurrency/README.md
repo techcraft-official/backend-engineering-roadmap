@@ -34,5 +34,5 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Đây là bản đồ mental model về cache và đồng thời; phần chuyên sâu phân tích kỹ cache stampede, locking, connection pool và cách kiểm soát tải thực tế.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
