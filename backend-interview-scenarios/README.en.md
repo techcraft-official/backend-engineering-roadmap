@@ -25,6 +25,7 @@ Distinguish unknown from failed. Reconcile using the same ID, use an idempotency
 </details>
 
 [Try the related exercise](https://techcraft-official.github.io/awesome-engineering/repo/system-design-101/en/?utm_source=github&utm_medium=referral&utm_campaign=backend-interview-scenarios)
+[Payment System Design · From Checkout to Reconciliation (English)](https://dub.sh/payment-udemy-en)
 
 ## 03 · All keys expire together. Add Redis capacity?
 

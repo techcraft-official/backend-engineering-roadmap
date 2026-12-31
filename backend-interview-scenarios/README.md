@@ -25,6 +25,7 @@ Phân biệt kết quả chưa biết và thất bại. Tra cứu giao dịch b�
 </details>
 
 [Thử tình huống liên quan](https://techcraft-official.github.io/awesome-engineering/repo/system-design-101/vi/?utm_source=github&utm_medium=referral&utm_campaign=backend-interview-scenarios)
+[Học tiếp trên Udemy · Payment System](https://dub.sh/payment-udemy)
 
 ## 03 · Cache hết hạn cùng lúc, thêm Redis có đủ?
 

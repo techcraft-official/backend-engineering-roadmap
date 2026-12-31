@@ -61,7 +61,7 @@ flowchart LR
 > *Roadmap này là bản đồ tổng quan 5 giai đoạn để biết mình cần học gì theo thứ tự. Để đi sâu cơ chế bên dưới, bài tập Production và phân tích trade-off đầy đủ:*
 
 - **TechCraft Dev Insider (Patreon — nhiều series mở miễn phí `P01–P05`):** [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Production Database Design](https://www.patreon.com/collection/2489303) · [Database Optimization](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
 
 ---
 
