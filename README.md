@@ -15,7 +15,7 @@ Triết lý biên tập của **TechCraft**:
 >
 > [Thử trực tiếp · Tính số kết nối tối thiểu](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
-> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
+> [English · Size a connection pool for 100 requests](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 **[Backend Interview Scenarios](backend-interview-scenarios/README.md)** · [English](backend-interview-scenarios/README.en.md)
 Luyện trả lời trong 90 giây rồi mở tiêu chí tự chấm.
