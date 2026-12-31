@@ -17,6 +17,9 @@ Triết lý biên tập của **TechCraft**:
 >
 > [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
+**[Backend Interview Scenarios](backend-interview-scenarios/README.md)** · [English](backend-interview-scenarios/README.en.md)
+Luyện trả lời trong 90 giây rồi mở tiêu chí tự chấm.
+
 ## Bản đồ 5 giai đoạn
 
 ```mermaid
