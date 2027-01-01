@@ -17,7 +17,7 @@ Triết lý biên tập của **TechCraft**:
 ---
 
 > **Một request đi qua những đâu trước khi chạm database?**
-> [Đọc ví dụ miễn phí](./01-networking-http/README.md) · [Học tiếp với Backend Internals trên Dev Insider](https://www.patreon.com/collection/2114789)
+> [Đọc ví dụ miễn phí](./01-networking-http/README.md)
 >
 > [Thử trực tiếp · Tính số kết nối tối thiểu](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
@@ -66,12 +66,26 @@ flowchart LR
 
 ---
 
-## Tài nguyên đào sâu từ TechCraft
+## Học tiếp · Further study
 
-> *Roadmap này là bản đồ tổng quan 5 giai đoạn để biết mình cần học gì theo thứ tự. Để đi sâu cơ chế bên dưới, bài tập Production và phân tích trade-off đầy đủ:*
+Khi API chậm, kiểm tra thời gian chờ kết nối trước khi tăng pool. *Check connection wait time before expanding the pool.*
 
-- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Production Database Design](https://www.patreon.com/collection/2489303) · [Database Optimization](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- [Dev Insider · Backend Internals (VI)](https://www.patreon.com/collection/2114789)
+- [Udemy · Backend Engineering (VI)](https://dub.sh/backend-udemy)
+
+<details>
+<summary>Khám phá tài liệu khác · More resources</summary>
+
+- [Dev Insider · Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789)
+- [Dev Insider · Database Internals](https://www.patreon.com/collection/2115129)
+- [Dev Insider · Production Database Design](https://www.patreon.com/collection/2489303)
+- [Dev Insider · Database Optimization](https://www.patreon.com/collection/2555584)
+- [Udemy · Database Internals](https://dub.sh/database-udemy)
+- [Udemy · Production Database Design](https://dub.sh/db-design-udemy)
+- [Udemy · Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+
+</details>
+
 
 ---
 
