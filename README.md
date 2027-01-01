@@ -6,7 +6,7 @@
 
 **Example** · A request passes through the proxy and application, then waits for a connection before running SQL. With 20 connections held for 100 ms each, the theoretical ceiling is 200 requests/s. At 300 requests/s, the queue can grow even with idle CPU.
 
-[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap#case-pool) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap#case-pool)
+[Phân tích sự cố](https://techcraft-official.github.io/cases/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap) · [Explore the case](https://techcraft-official.github.io/cases/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap)
 
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap)
 
@@ -63,6 +63,23 @@ flowchart LR
    - [`engineering-cheatsheets`](https://github.com/techcraft-official/engineering-cheatsheets) — `6` cheat sheet tra cứu nhanh hằng ngày.
 
 ---
+
+## Tự kiểm chứng · Reproduce the result
+
+Pool · Sau lỗi SQL, trả kết nối trong finally giúp số kết nối rảnh từ 0 lên 1.
+
+Pool · Available connections after an error, 0 → 1.
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md)
+
+Trong thư mục `production-failure-labs` · From the lab directory
+
+```sh
+python -X utf8 labs.py pool --lang vi
+python -X utf8 labs.py pool --lang en
+```
+
+Kết quả mô phỏng · Simulated results, not production benchmarks.
 
 ## Học tiếp · Further study
 

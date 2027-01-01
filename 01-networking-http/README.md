@@ -2,6 +2,8 @@
 
 > Mục tiêu: Hiểu hành trình thật của một request trước khi nó kịp chạm tới dòng code đầu tiên trong Controller.
 
+> [Đọc miễn phí P01 · Đường đi của request](https://www.patreon.com/posts/155821288) · [Free HTTP lesson in Vietnamese](https://www.patreon.com/posts/155821288)
+
 ## 1. HTTP/1.1 vs HTTP/2 và tác động đến kết nối
 
 - **HTTP/1.1:** Trình duyệt thường giới hạn khoảng 6 kết nối TCP đồng thời cho mỗi domain. Dễ bị head-of-line blocking ở tầng ứng dụng.
@@ -43,6 +45,8 @@ Hai lớp này bổ trợ nhau chứ không thay thế nhau.
 - [ ] Chọn đúng SSE / Polling / WebSocket theo chiều dữ liệu thật sự cần thiết.
 
 ---
+
+**Thử thay đổi một thông số.** Proxy mất 40 ms và SQL mất 20 ms. Nếu chờ kết nối 950 ms, tổng thời gian là 1.010 ms. Giảm thời gian chờ xuống 300 ms thì còn 360 ms. [Thử giữ nguyên tải](https://techcraft-official.github.io/cases/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases) · [Try the same workload](https://techcraft-official.github.io/cases/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases)
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Tài liệu này tóm gọn bản đồ từng hop mạng và điểm nghẽn thường gặp; bản chuyên sâu mổ xẻ trọn vẹn request lifecycle, TCP/TLS, keep-alive và hành vi dưới tải thật.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
