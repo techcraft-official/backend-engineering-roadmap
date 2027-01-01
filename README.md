@@ -2,9 +2,11 @@
 
 > Lộ trình 5 giai đoạn giúp Software Engineer chuyển từ *"biết viết API chạy được"* sang **hiểu bản chất bên dưới**, **đánh giá đúng trade-off** và **tự tin xử lý hệ thống Production**.
 
-**Ví dụ thực tế** · Pool có 20 kết nối, mỗi request giữ một kết nối 100 ms. Trần lý thuyết của pool là 200 request/giây. Nếu nhận 300 request/giây liên tục, hàng đợi sẽ tăng dù CPU còn rảnh.
+**Ví dụ thực tế** · Một request đi qua proxy và ứng dụng rồi chờ kết nối trước khi chạy SQL. Với 20 kết nối và mỗi request giữ một kết nối 100 ms, trần lý thuyết là 200 request/giây. Nếu nhận 300 request/giây, hàng đợi có thể tăng dù CPU còn rảnh.
 
-**Example** · With 20 connections held for 100 ms each, the pool caps throughput at 200 requests/s. At 300 requests/s, the queue grows even with idle CPU.
+**Example** · A request passes through the proxy and application, then waits for a connection before running SQL. With 20 connections held for 100 ms each, the theoretical ceiling is 200 requests/s. At 300 requests/s, the queue can grow even with idle CPU.
+
+[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap#case-pool) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap#case-pool)
 
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap)
 
@@ -18,10 +20,6 @@ Triết lý biên tập của **TechCraft**:
 
 > **Một request đi qua những đâu trước khi chạm database?**
 > [Đọc ví dụ miễn phí](./01-networking-http/README.md)
->
-> [Thử trực tiếp · Tính số kết nối tối thiểu](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
->
-> [English · Size a connection pool for 100 requests](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 **[Backend Interview Scenarios](backend-interview-scenarios/README.md)** · [English](backend-interview-scenarios/README.en.md)
 Luyện trả lời trong 90 giây rồi mở tiêu chí tự chấm.
