@@ -2,6 +2,12 @@
 
 > Lộ trình 5 giai đoạn giúp Software Engineer chuyển từ *"biết viết API chạy được"* sang **hiểu bản chất bên dưới**, **đánh giá đúng trade-off** và **tự tin xử lý hệ thống Production**.
 
+**Ví dụ thực tế** · Pool có 20 kết nối, mỗi request giữ một kết nối 100 ms. Trần lý thuyết của pool là 200 request/giây. Nếu nhận 300 request/giây liên tục, hàng đợi sẽ tăng dù CPU còn rảnh.
+
+**Example** · With 20 connections held for 100 ms each, the pool caps throughput at 200 requests/s. At 300 requests/s, the queue grows even with idle CPU.
+
+[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap)
+
 Triết lý biên tập của **TechCraft**:
 - **Truth > Virality** — Không đơn giản hóa sai bản chất.
 - **Understanding > Memorization** — Hiểu cơ chế để suy luận, không học vẹt.
