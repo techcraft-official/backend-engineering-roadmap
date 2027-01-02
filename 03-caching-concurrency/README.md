@@ -33,6 +33,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Gộp lượt đọc khi cache hết hạn](https://techcraft-official.github.io/playgrounds/stampede/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_03) · **EN** [Coalesce cache misses](https://techcraft-official.github.io/playgrounds/stampede/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_03)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Đây là bản đồ mental model về cache và đồng thời; phần chuyên sâu phân tích kỹ cache stampede, locking, connection pool và cách kiểm soát tải thực tế.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

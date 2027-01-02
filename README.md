@@ -4,9 +4,9 @@
 
 **Ví dụ thực tế** · Một request đi qua proxy và ứng dụng rồi chờ kết nối trước khi chạy SQL. Với 20 kết nối và mỗi request giữ một kết nối 100 ms, trần lý thuyết là 200 request/giây. Nếu nhận 300 request/giây, hàng đợi có thể tăng dù CPU còn rảnh.
 
-**Example** · A request passes through the proxy and application, then waits for a connection before running SQL. With 20 connections held for 100 ms each, the theoretical ceiling is 200 requests/s. At 300 requests/s, the queue can grow even with idle CPU.
-
 [Phân tích sự cố](https://techcraft-official.github.io/cases/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap) · [Explore the case](https://techcraft-official.github.io/cases/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=backend-engineering-roadmap)
+
+**Example** · A request passes through the proxy and application, then waits for a connection before running SQL. With 20 connections held for 100 ms each, the theoretical ceiling is 200 requests/s. At 300 requests/s, the queue can grow even with idle CPU.
 
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=backend-engineering-roadmap)
 

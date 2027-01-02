@@ -46,6 +46,8 @@ Khi API chậm nhưng câu SQL nhanh, luôn đo đủ 5 đoạn:
 
 ---
 
+> **Thử trên TechCraft Hub** · [Tìm nguyên nhân API timeout](https://techcraft-official.github.io/cases/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_05) · **EN** [Investigate an API timeout](https://techcraft-official.github.io/cases/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_05)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Khung trên giúp định hình những gì cần đo; nội dung chuyên sâu đi vào distributed tracing, tail latency p95/p99, graceful shutdown và quy trình vận hành thực chiến.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

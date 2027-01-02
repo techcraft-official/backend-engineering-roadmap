@@ -49,6 +49,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Ước lượng chi phí đọc index](https://techcraft-official.github.io/playgrounds/index-scan/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_02) · **EN** [Estimate index read cost](https://techcraft-official.github.io/playgrounds/index-scan/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_02)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo khung kiến thức Database cốt lõi theo thứ tự học; bản đầy đủ đi sâu cấu trúc page/B+Tree, MVCC, WAL và bài toán thiết kế DB chịu tải Production.
 > - **Đọc chuyên sâu:** [Database Internals (Dev Insider)](https://www.patreon.com/collection/2115129)
 > - **Xem giáo trình và học phí:** [Database Internals (Udemy)](https://dub.sh/database-udemy)

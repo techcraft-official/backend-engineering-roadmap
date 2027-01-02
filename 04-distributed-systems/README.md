@@ -45,6 +45,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Đo độ dài hàng đợi](https://techcraft-official.github.io/playgrounds/queue/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_04) · **EN** [Model queue growth](https://techcraft-official.github.io/playgrounds/queue/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=backend_04)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Mục này điểm lại các khái niệm nền của hệ thống phân tán; bản trọn bộ đào sâu lỗi một phần, idempotency, hàng đợi bất đồng bộ và thiết kế chịu lỗi Production.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
